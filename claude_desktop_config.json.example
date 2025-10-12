@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hackernews": {
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/hn-mcp-server-vibe/build/index.js"]
+    }
+  }
+}
