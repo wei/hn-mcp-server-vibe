@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides comprehensive access to the HackerNews API. This server enables AI assistants and other MCP clients to search, retrieve, and interact with HackerNews content including stories, comments, polls, users, and more.
 
+<a href="https://glama.ai/mcp/servers/@wei/hn-mcp-server-vibe">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@wei/hn-mcp-server-vibe/badge" alt="HackerNews Server MCP server" />
+</a>
+
 ## Features
 
 This MCP server exposes 15 tools covering all available HackerNews API endpoints:
